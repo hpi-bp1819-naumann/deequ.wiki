@@ -13,4 +13,7 @@ Gerne später mit mehr Details auffüllen, wieso weshalb warum gut/schlecht ;)
 - Malte arbeitet gerade dran
 
 ## Node + Express
+- Mats findet gut aber funzt nicht für unseren Zweck
+
+## Finatra
 - Mats arbeitet gerade dran
