@@ -1,5 +1,7 @@
 Gerne später mit mehr Details auffüllen, wieso weshalb warum gut/schlecht ;)
 
+--> vielleicht eher ins Backend-Repo verschieben
+
 ## Akka-HTTP
 - Paul findet nicht gut
 
